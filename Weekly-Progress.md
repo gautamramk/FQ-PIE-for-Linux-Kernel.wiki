@@ -1,0 +1,12 @@
+# This is the weekly progress for Assignment SIM - 022 of the course Computer Networks CO300
+
+## Weekly Progress
+
+### Week 1 (September 21st - September 27th)
+* Allotted the project.
+* Read about Active Queue Management (AQM).
+* Read briefly the various AQM algorithms; RED, CoDel and PIE.
+* Read in detail the paper "PIE: A Lightweight Control Scheme to Address the
+Bufferbloat Problem".
+* Read RFC 8033 "Proportional Integral Controller Enhanced (PIE):
+    A Lightweight Control Scheme to Address the Bufferbloat Problem"
