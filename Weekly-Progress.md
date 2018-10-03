@@ -12,5 +12,6 @@ Bufferbloat Problem".
     A Lightweight Control Scheme to Address the Bufferbloat Problem"
 
 ### Week 2 (September 28th  - October 4th)
+* Asked mentor for reference material for implementation as no internet draft, paper or RFC exists.
 * Read implementation of RED, CoDel, and PIE algorithms for linux kernel.
 * Read implementation of CoDel FQ for linux kernel.
