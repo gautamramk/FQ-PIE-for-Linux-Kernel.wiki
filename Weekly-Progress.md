@@ -10,3 +10,7 @@
 Bufferbloat Problem".
 * Read RFC 8033 "Proportional Integral Controller Enhanced (PIE):
     A Lightweight Control Scheme to Address the Bufferbloat Problem"
+
+### Week 2 (September 28th  - October 4th)
+* Read implementation of RED, CoDel, and PIE algorithms for linux kernel.
+* Read implementation of CoDel FQ for linux kernel.
