@@ -15,3 +15,7 @@ Bufferbloat Problem".
 * Asked mentor for reference material for implementation as no internet draft, paper or RFC exists.
 * Read implementation of RED, CoDel, and PIE algorithms for linux kernel.
 * Read implementation of CoDel FQ for linux kernel.
+
+### Week 3 (October 5th - October 11th)
+* Read up on Linux Kernel Modules
+* Read up on Linux Kernel Network Structures
