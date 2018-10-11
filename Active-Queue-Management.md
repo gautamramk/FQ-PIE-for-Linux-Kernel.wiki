@@ -15,3 +15,67 @@ An example is as follows, consider flows A, B and C. The queue is currently full
 
 Another problem which might arise is when the sender reduces its sending rate for a certain amount of time, and then tries to find out if the network is no longer congested by increasing the rate again subject to a ramp-up.
 Almost all the senders will use the same time delay before increasing their rates. When these delays expire, at the same time, all the senders will send additional packets, the router queue will again overflow, more packets will be dropped, the senders will all back off for a fixed delay. This situation will occur repeatedly and leads to inefficient use of bandwith.
+
+
+### AQM Algorithms
+
+#### RED (Random early detection)
+
+Random Early Detection, or RED, is an active queue management algorithm for routers suited for congestion avoidance. In contrast to traditional queue management algorithms, which drop packets only when the buffer is full, the RED algorithm drops arriving packets probabilistically. The probability of drop increases as the estimated average queue size grows. RED responds to a time-averaged queue length, not an instantaneous one.
+
+  ```
+ REDAlgorithm()  
+
+	avg ← average queue size
+
+	while packetsarrive
+
+		if(minth <= avg AND avg < maxth)
+
+			Compute pa  with probability pb
+
+			drop the arriving packet
+
+		else if  (maxth < avg)
+
+			drop the arriving packet
+
+		endif
+
+end REDAlgorithm
+
+```
+
+RED algorithm contains two main sub algorithms (parts):
+
+1. For computing the average queue size that determines the degree of burstiness that will be allowed in the routers queue.
+
+2. For calculating the packet- dropping probability that determines how frequently the router drops packets, given the current level of congestion.
+
+There exist variants of RED like Weighted RED, Adaptive RED etc.
+
+
+
+
+#### CoDel
+
+The theory behind CoDel is based on observations of packet behavior in packet-switched networks under the influence of data buffers. CoDel was developed as an attempt to address the problem of bufferbloat.
+
+CoDel is a simple algorithm with no parameters. Thus, it overcomes the problem of RED.
+
+**Algorithm:**
+```
+
+	100ms dropping interval set
+	Queuing delay is calculated for each packet. (Dequeue time - Enqueue time)
+	Lowest delay is maintained
+	If lowest delay is greater than 5ms 
+		drop last packet
+		dropping interval is set to 100/root(2)
+	Else
+		dropping interval reset to 100	 
+```
+-   Dropping Intervals are set as - 100 , 100/root(2) , 100/root(3) , 100/root(4) ... where 2,3,4,5... signify the number of packets dropped
+
+
+#### PIE
