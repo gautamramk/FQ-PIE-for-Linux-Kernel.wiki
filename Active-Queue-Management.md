@@ -79,3 +79,36 @@ CoDel is a simple algorithm with no parameters. Thus, it overcomes the problem o
 
 
 #### PIE
+
+PIE also aims to keep the benefits of RED: including easy implementation and scalability to high speeds. Similar to RED, PIE randomly drops an incoming packet at the onset of the congestion. The congestion detection, however, is based on the queueing latency
+instead of the queue length like RED. Furthermore, PIE also uses the derivative of the queuing latency to help determine congestion levels and an appropriate response.
+
+PIE is comprised of three simple basic components: 
+- random dropping at enqueueing 
+- periodic drop probability update 
+- latency calculation 
+
+When a packet arrives, a random decision is made regarding whether to drop the packet. The drop probability is updated periodically based on how far the current latency is away from the target and whether the queuing latency is currently trending up or down. The queueing latency can be obtained using direct measurements or using estimations calculated from the queue length and the dequeue rate.
+
+        Random Drop
+             /               --------------
+     -------/  -------------->    | | | | | -------------->
+            /|\                   | | | | |
+             |               --------------
+             |             Queue Buffer   \
+             |                     |       \
+             |                     |queue   \
+             |                     |length   \
+             |                     |          \
+             |                    \|/         \/
+             |          -----------------    -------------------
+             |          |     Drop      |    |                 |
+             -----<-----|  Probability  |<---| Latency         |
+                        |  Calculation  |    | Calculation     |
+                        -----------------    -------------------
+
+
+
+                      Figure 1. The PIE Structure
+
+
