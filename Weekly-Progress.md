@@ -19,3 +19,6 @@ Bufferbloat Problem".
 ### Week 3 (October 5th - October 11th)
 * Read up on Linux Kernel Modules
 * Read up on Linux Kernel Network Structures
+
+### Week 4 (October 12th - October 18th)
+* Incorporated changes on to the linux kernel tree.
