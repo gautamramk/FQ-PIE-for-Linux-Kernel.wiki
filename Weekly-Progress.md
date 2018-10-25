@@ -22,3 +22,8 @@ Bufferbloat Problem".
 
 ### Week 4 (October 12th - October 18th)
 * Incorporated changes on to the linux kernel tree.
+
+### Week 5 (October 19th - October 25th)
+* Detailed read-up of the IETF RFC on PIE.
+* Validated our implementation with the algorithm given in the RFC.
+* Corrected the bugs found.
