@@ -27,3 +27,14 @@ Bufferbloat Problem".
 * Detailed read-up of the IETF RFC on PIE.
 * Validated our implementation with the algorithm given in the RFC.
 * Corrected the bugs found.
+
+### Week 6 (October 26th- November 1st)
+* Discussed the implementation of FQ-PIE with mentors
+* Clarified doubts on whether the paremeter 'TARGET' can be used as a common value for all the queues.
+* Compiled the linux kernel 4.18 with FQ-PIE.
+* Added FQ-PIE support for the iproute2 tc package.
+
+### Week 8 (November 2nd - November 8th)
+* Started testing the code on the physical testbed, using flent.
+* Faced heavy logical errors. Multiple flows were crashing on the dequeue function.
+* Restart creating the module in a stepwise manner for easy debugging.
