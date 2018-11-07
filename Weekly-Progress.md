@@ -38,3 +38,6 @@ Bufferbloat Problem".
 * Started testing the code on the physical testbed, using flent.
 * Faced heavy logical errors. Multiple flows were crashing on the dequeue function.
 * Restart creating the module in a stepwise manner for easy debugging.
+* Started failing again when timer functionality was added. Failure occurs in dequeue function.
+* Recompiled kernel with lockdep, this functionality is to log all possible logs and deadlocks in the system.
+* System panic error while booting the kernel with lockdep. Recompiled the 4.18 kernel multiple times with lockdep enabled, kept failing to boot. Booted successfully when compiled without lockdep.
