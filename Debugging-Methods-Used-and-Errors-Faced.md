@@ -9,3 +9,8 @@ struct fq_pie_flow *flow;
 struct list_head *head;
 u32 uninitialized_var(pkt_len);
 `
+`struct fq_pie_sched_data *q = qdisc_priv(sch);
+struct sk_buff *skb = NULL;
+struct fq_pie_flow *flow;
+struct list_head *head;
+u32 uninitialized_var(pkt_len);`
