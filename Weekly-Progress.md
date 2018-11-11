@@ -41,3 +41,8 @@ Bufferbloat Problem".
 * Started failing again when timer functionality was added. Failure occurs in dequeue function.
 * Recompiled kernel with lockdep, this functionality is to log all possible logs and deadlocks in the system.
 * System panic error while booting the kernel with lockdep. Recompiled the 4.18 kernel multiple times with lockdep enabled, kept failing to boot. Booted successfully when compiled without lockdep.
+* Found out the error, we missed out a pointer initialization to null, which caused a segfault.
+
+### Week 9 (November 9th - November 15th)
+* Final touchups to the project, setting up the repository correctly.
+* Integrated the modularized sch_pie.c.
